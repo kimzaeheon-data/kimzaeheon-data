@@ -1,5 +1,7 @@
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Website-D63724?style=flat-square&logo=googlechrome&logoColor=white)](https://kimzaeheon-data.github.io/)
+
 # Kim Jaeheon · AI Engineer
 
 ### 실험과 검증을 통해 AI 모델을 개선하고 서비스로 연결하는 AI 엔지니어
